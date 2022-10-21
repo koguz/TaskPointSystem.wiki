@@ -1,5 +1,3 @@
-# Contributors
-
 The software has been developed by Kaya Oğuz, but several contributions has been made through the years. 
 
 * Summer 2022: Arda Kestane, Emre Dülek, Umut Karakuyu have added support for multiple courses and projects; implemented email notifications; user profile enhancements.
